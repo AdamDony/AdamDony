@@ -1,6 +1,6 @@
 # Md Nur-A-Adam Dony
 
-I am a PhD candidate in Electrical and Computer Engineering at Tennessee Technological University. I work in the Safe Autonomy Lab with Prof. Syed Ali Asad Rizvi.
+I am a PhD candidate in Electrical and Computer Engineering.
 
 I study control methods that learn from data and keep the system safe while they learn. My work covers model-free reinforcement learning control, control barrier functions, Koopman operator methods, and transition control of VTOL aircraft.
 
